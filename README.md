@@ -43,6 +43,12 @@
 
 **工具**：`Git` · `GitHub` · `IDEA` · `Python`
 
+### 🚀 我的项目
+
+- **[skill-lint](https://github.com/xiohoa/skill-lint)** — 检查 Agent Skill（`SKILL.md`）写得对不对的小工具：name 格式、description 有没有写触发时机、失效链接、TODO 占位一次查完。`JavaScript / Node.js`，零依赖，用法：`node bin/skill-lint.js <你的技能路径>`
+- **文旅景点信息管理系统** — Java + 前端全栈课程项目：景点浏览 / 搜索 / 评论 / 收藏，带管理后台和控制台，面向对象建模（抽象类、多态、接口）+ 本地数据持久化
+- **开源贡献** — 参与前后端开源项目修 bug、补测试，例如给 [neomjs/neo](https://github.com/neomjs/neo) 提过防抖函数在 Node 下失效的修复 PR，学习读贡献指南、照模板提 PR、跟维护者协作
+
 ---
 
 <p align="center">
