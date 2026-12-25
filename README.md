@@ -6,10 +6,11 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/MyBatis-BB1B1B?style=flat-square&logoColor=white" alt="MyBatis" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
 
 ---
@@ -21,15 +22,13 @@
 - 🔭 关注实用的小工具和好看的界面，偏爱简洁、协调、有细节的设计
 - 🤝 正在参与开源贡献，学习读别人的代码、提 PR、跟维护者协作
 
-### 我在做什么
-
-- 📌 **每周一个小项目**：根据热门方向或日常需求，写一个小工具并开源到这里
-- 📌 **每日开源贡献**：在前后端项目里修 bug、补测试、做优化
-- 📌 **持续打磨课程项目**：把做过的系统做得更完整、更好看
-
 ### 技术栈
 
-`Java` · `JavaScript` · `Vue` · `Python` · `HTML/CSS` · `Git` · `MySQL`
+**后端**：`Java` · `Spring Boot` · `MyBatis` · `MySQL` · `Maven` · `RESTful API`
+
+**前端**：`JavaScript` · `Vue` · `HTML / CSS` · `Three.js`
+
+**工具**：`Git` · `GitHub` · `IDEA` · `Python`
 
 ---
 
