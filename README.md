@@ -25,7 +25,7 @@
 ### 技术栈
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql,js,vue,html,css,threejs,nodejs,python,git,github,idea,vscode&perline=7" alt="技术栈图标" />
+  <img src="https://skillicons.dev/icons?i=java,spring,maven,mysql,redis,linux,docker,nginx,js,ts,vue,react,html,css,tailwind,threejs,nodejs,vite,npm,python,git,github,idea,vscode,postman,markdown&perline=9" alt="技术栈图标" />
 </p>
 
 **后端**：`Java` · `Spring Boot` · `MyBatis` · `MySQL` · `Maven` · `RESTful API`
