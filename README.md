@@ -24,6 +24,10 @@
 
 ### 技术栈
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,js,vue,html,css,threejs,nodejs,python,git,github,idea,vscode&perline=7" alt="技术栈图标" />
+</p>
+
 **后端**：`Java` · `Spring Boot` · `MyBatis` · `MySQL` · `Maven` · `RESTful API`
 
 **前端**
@@ -42,6 +46,10 @@
 - Prompt 工程：把需求写清楚，让 AI 一次做对，少返工
 
 **工具**：`Git` · `GitHub` · `IDEA` · `Python`
+
+### 开源贡献
+
+- **[neomjs/neo](https://github.com/neomjs/neo/pull/24835)** — 修复 Scheduler 指南 e2e 竞态（先 hover 再量坐标），PR #24835 已合并
 
 ### 🚀 我的项目
 
