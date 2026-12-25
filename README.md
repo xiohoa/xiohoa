@@ -47,10 +47,6 @@
 
 **工具**：`Git` · `GitHub` · `IDEA` · `Python`
 
-### 开源贡献
-
-- **[neomjs/neo](https://github.com/neomjs/neo/pull/24835)** — 修复 Scheduler 指南 e2e 竞态（先 hover 再量坐标），PR #24835 已合并
-
 ### 🚀 我的项目
 
 - **[skill-lint](https://github.com/xiohoa/skill-lint)** — 检查 Agent Skill（`SKILL.md`）写得对不对的小工具：name 格式、description 有没有写触发时机、失效链接、TODO 占位一次查完。`JavaScript / Node.js`，零依赖，用法：`node bin/skill-lint.js <你的技能路径>`
