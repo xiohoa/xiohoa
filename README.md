@@ -26,7 +26,20 @@
 
 **后端**：`Java` · `Spring Boot` · `MyBatis` · `MySQL` · `Maven` · `RESTful API`
 
-**前端**：`JavaScript` · `Vue` · `HTML / CSS` · `Three.js`
+**前端**
+
+- `JavaScript (ES6+)` · `Vue 3`：组件化开发、状态与路由、表单与列表交互
+- `HTML5 / CSS3`：语义化结构、Flex / Grid 布局、响应式适配手机与桌面
+- `Three.js / WebGL`：3D 场景、粒子与滚动动效，给页面加一点氛围感
+- 界面细节：液态玻璃、微动效、深色模式，追求简洁协调、不堆特效
+- 接口对接：REST API 联调、数据渲染、分页 / 搜索 / 评论等常见业务交互
+- 前端工程化：`Git` 版本管理、模块拆分、本地离线资源打包
+
+**AI 开发工具**
+
+- `Muse` · `ChatGPT` · `Cursor`：日常 AI 辅助编程，查思路、改 bug、写文档
+- Agent 工作流：把重复任务交给 AI Agent 自动跑，自己把关结果
+- Prompt 工程：把需求写清楚，让 AI 一次做对，少返工
 
 **工具**：`Git` · `GitHub` · `IDEA` · `Python`
 
